@@ -1,10 +1,10 @@
-# device.esp8266
+# caOS-devices-esp8266
 
 caOS 的 ESP8266 裝置端韌體，以 ESP-IDF（C）打造。
 
 >適用於 ESP8266 晶片的 caOS 智慧裝置韌體 —— 提供 Wi-Fi 連線、caOS雲端客戶端與裝置配對伺服器。
 
-device.esp8266 是 caOS 生態系中的裝置端系統，燒錄到 ESP8266 後會開啟 Wi-Fi AP 供手機配對（setup server），並透過 caos client 與 caOS-central／雲端 API 保持連線，回報裝置狀態與接收控制指令。
+caOS-devices-esp8266 是 caOS 生態系中的裝置端系統，燒錄到 ESP8266 後會開啟 Wi-Fi AP 供手機配對（setup server），並透過 caos client 與 caOS-central／雲端 API 保持連線，回報裝置狀態與接收控制指令。
 
 ## Prerequisites
 
@@ -40,8 +40,8 @@ make monitor    # 或 idf.py -p /dev/ttyUSB0 monitor
 主要專案結構：
 
 ```plaintext
-├── CMakeLists.txt         (專案設定，project(device.esp8266))
-├── Makefile               (舊式 Make 入口，PROJECT_NAME := device.esp8266)
+├── CMakeLists.txt         (專案設定，project(caOS-devices-esp8266))
+├── Makefile               (舊式 Make 入口，PROJECT_NAME := caOS-devices-esp8266)
 ├── sdkconfig              (ESP-IDF組態)
 ├── main
 │   ├── CMakeLists.txt     (元件註冊)
@@ -59,6 +59,6 @@ make monitor    # 或 idf.py -p /dev/ttyUSB0 monitor
 
 ## 授權
 
-device.esp8266 以 [MIT License](LICENSE) 授權。
+caOS-devices-esp8266 以 [MIT License](LICENSE) 授權。
 
 > (c) 2022 [Star Inc.](https://starinc.xyz)
