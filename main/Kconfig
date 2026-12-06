@@ -1,0 +1,38 @@
+# caOS-devices-esp8266 configuration
+
+menu "caOS Device Configuration"
+
+    config CAOS_AP_PASSWORD
+        string "SoftAP password for pairing hotspot (empty = open AP)"
+        default ""
+        help
+            Password for the Wi-Fi AP that the device creates for phone pairing.
+            Leave empty to create an open (unsecured) AP.
+
+    config CAOS_API_URL
+        string "caOS cloud API URL"
+        default "https://client.startw.cf/metastar_caos/cloud/automate/state"
+        help
+            The cloud API endpoint polled for device state commands.
+
+    config CAOS_API_TOKEN
+        string "caOS API token (sent as CAOS header)"
+        default ""
+        help
+            Authentication token sent in the CAOS header with each poll request.
+
+    config CAOS_POLL_INTERVAL_MS
+        int "Cloud polling interval (milliseconds)"
+        default 5000
+        range 1000 600000
+        help
+            How often the device polls the cloud API for state updates.
+
+    config CAOS_RELAY_GPIO
+        int "Relay control GPIO pin number"
+        default 2
+        range 0 33
+        help
+            GPIO pin used to drive the relay/LED based on cloud ON/OFF commands.
+
+endmenu
